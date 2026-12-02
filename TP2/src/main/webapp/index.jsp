@@ -7,6 +7,8 @@
 <body>
     <h1>StudentWeb</h1>
 
-    <a href="students.jsp">Go to students</a>
+    <a href="${pageContext.request.contextPath}/studentsList">
+        Go to students
+    </a>
 </body>
 </html>
